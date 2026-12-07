@@ -1,0 +1,61 @@
+name: Profile README
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate README
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Check profile files
+        run: |
+          node --check scripts/update-activity.mjs
+          node scripts/update-activity.mjs --check
+
+  publish:
+    name: Publish GitHub activity
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Refresh public repository activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+          PROFILE_REPO: ${{ github.repository }}
+        run: |
+          gh api --paginate --slurp "users/$PROFILE_OWNER/repos?type=owner&sort=pushed&direction=desc&per_page=100" > "$RUNNER_TEMP/profile-repos.json"
+          node scripts/update-activity.mjs --refresh "$RUNNER_TEMP/profile-repos.json" "$PROFILE_REPO"
+      - name: Publish changed README
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Refresh GitHub profile activity'
+          git push origin HEAD:refs/heads/main
