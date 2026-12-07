@@ -6,7 +6,7 @@
 
 ## About me
 
-I'm a software engineering student at the **Posts and Telecommunications Institute of Technology (PTIT)** in Hanoi, Vietnam. I build full-stack web applications with Java, Spring Boot, and React. My projects have given me hands-on experience with concurrent transactions, authentication, real-time updates, and automated deployments.
+I'm a software engineering student at the **Posts and Telecommunications Institute of Technology (PTIT)** in Hanoi, Vietnam. I build full-stack web applications with Java, Spring Boot, and React. My projects have given me hands-on experience with concurrent transactions, authentication, real-time updates, and automated deployments. I'm also familiar with microservices architecture and event-driven messaging with Apache Kafka.
 
 ## Featured projects
 
@@ -33,9 +33,9 @@ A banking simulation for internal and interbank transfers.
 
 | Area | Technologies |
 | --- | --- |
-| Backend | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, WebSocket/STOMP |
+| Backend | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, WebSocket/STOMP, Microservices |
 | Frontend | React, Redux Toolkit, React Router, TypeScript, JavaScript, HTML, CSS |
-| Data | SQL, MySQL, PostgreSQL, Redis |
+| Data & messaging | SQL, MySQL, PostgreSQL, Redis, Apache Kafka |
 | DevOps & testing | GitHub Actions, Docker, Docker Compose, Nginx, VPS deployments, JUnit, Mockito, Postman |
 
 ## GitHub activity
