@@ -1,18 +1,47 @@
+# Vu Viet Tien
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/tienvuiet) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/tien.vuviet.3914/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@sacanana) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Tiến Vũ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tienvuviet151906@gmail.com) 
+<img src="./assets/profile-header.svg" width="100%" alt="Full-stack development with Java, Spring Boot, React, and GitHub Actions">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tienvuiet&theme=panda&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=tienvuiet&theme=panda&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tienvuiet&theme=panda&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[Email](mailto:tienvuviet151906@gmail.com) · [Repositories](https://github.com/tienvuiet?tab=repositories)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About me
 
----
-[![](https://komarev.com/ghpvc/?username=tienvuiet&icon=0&color=0)](https://visitcount.itsvg.in)
+I'm a software engineering student at the **Posts and Telecommunications Institute of Technology (PTIT)** in Hanoi, Vietnam. I build full-stack web applications with Java, Spring Boot, and React. My projects have given me hands-on experience with concurrent transactions, authentication, real-time updates, and automated deployments.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured projects
+
+### [Cinema Ticket Booking](https://github.com/tienvuiet/project-book_movie_tickets)
+
+A booking platform with live seat maps, online payments, and an automated deployment pipeline.
+
+- Prevented double bookings with atomic Redis Lua seat holds and MySQL row locks. Used STOMP over WebSocket to update seat availability in real time.
+- Handled duplicate and delayed payOS webhooks with signature verification, idempotent processing, and payment reconciliation.
+- Automated **45 tests** and Docker builds with GitHub Actions. Deployed to a VPS with Docker Compose, health checks, and automatic rollback on deployment failure.
+
+`Java` · `Spring Boot` · `React` · `MySQL` · `Redis` · `WebSocket` · `Docker`
+
+### [Rikkei Bank](https://github.com/tienvuiet/java_service_project_bank)
+
+A banking simulation for internal and interbank transfers.
+
+- Used MySQL row locks and atomic balance updates to keep concurrent transfers consistent. Added fund holds for pending interbank requests.
+- Enforced three user roles with Spring Security and revoked JWT access tokens on logout with Redis.
+
+`Java 21` · `Spring Boot` · `React` · `MySQL` · `Redis` · `JUnit`
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT, WebSocket/STOMP |
+| Frontend | React, Redux Toolkit, React Router, TypeScript, JavaScript, HTML, CSS |
+| Data | SQL, MySQL, PostgreSQL, Redis |
+| DevOps & testing | GitHub Actions, Docker, Docker Compose, Nginx, VPS deployments, JUnit, Mockito, Postman |
+
+## GitHub activity
+
+<!-- github-activity:start -->
+
+[Browse public repositories](https://github.com/tienvuiet?tab=repositories)
+
+<!-- github-activity:end -->
