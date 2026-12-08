@@ -42,13 +42,13 @@ A banking simulation for internal and interbank transfers.
 
 <!-- github-activity:start -->
 
-**313** active public repositories (excluding forks and this profile).
+**319** active public repositories (excluding forks and this profile).
 
-- [project-book\_movie\_tickets](https://github.com/tienvuiet/project-book_movie_tickets) · last push 2026-12-05
-- [HN-KS24-CNTT4\_AppliedAI\_DanhGiaNangLuc](https://github.com/tienvuiet/HN-KS24-CNTT4_AppliedAI_DanhGiaNangLuc) · last push 2026-12-03
-- [HN-KS24-CNTT4\_DevOps\_DanhGiaNangLuc](https://github.com/tienvuiet/HN-KS24-CNTT4_DevOps_DanhGiaNangLuc) · last push 2026-12-02
-- [devops-dgnl-test03](https://github.com/tienvuiet/devops-dgnl-test03) · last push 2026-12-02
-- [devops-dgnl-test02](https://github.com/tienvuiet/devops-dgnl-test02) · last push 2026-12-01
+- [JLPT\_N3\_Vocabulary](https://github.com/tienvuiet/JLPT_N3_Vocabulary) · last push 2026-12-08
+- [AI-Drivent-ss02](https://github.com/tienvuiet/AI-Drivent-ss02) · last push 2026-12-08
+- [AI-Drive-S01-S2](https://github.com/tienvuiet/AI-Drive-S01-S2) · last push 2026-12-07
+- [AI-Drive-S01-P4](https://github.com/tienvuiet/AI-Drive-S01-P4) · last push 2026-12-07
+- [AI-Drive-S01-N4](https://github.com/tienvuiet/AI-Drive-S01-N4) · last push 2026-12-07
 
 [Browse all repositories](https://github.com/tienvuiet?tab=repositories)
 
