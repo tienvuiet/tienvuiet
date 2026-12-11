@@ -42,13 +42,13 @@ A banking simulation for internal and interbank transfers.
 
 <!-- github-activity:start -->
 
-**326** active public repositories (excluding forks and this profile).
+**328** active public repositories (excluding forks and this profile).
 
+- [AI-Drive-S05-bai15](https://github.com/tienvuiet/AI-Drive-S05-bai15) · last push 2026-12-11
+- [AI-Drive-S05-bai13](https://github.com/tienvuiet/AI-Drive-S05-bai13) · last push 2026-12-11
 - [AI-Drive-S04-bai6](https://github.com/tienvuiet/AI-Drive-S04-bai6) · last push 2026-12-10
 - [AI-Drive-S04-bai3](https://github.com/tienvuiet/AI-Drive-S04-bai3) · last push 2026-12-10
 - [AI-Drive-S04-bai4](https://github.com/tienvuiet/AI-Drive-S04-bai4) · last push 2026-12-10
-- [AI-Drive-S04-kha1](https://github.com/tienvuiet/AI-Drive-S04-kha1) · last push 2026-12-10
-- [project-GoWhere](https://github.com/tienvuiet/project-GoWhere) · last push 2026-12-10
 
 [Browse all repositories](https://github.com/tienvuiet?tab=repositories)
 
