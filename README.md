@@ -42,13 +42,13 @@ A banking simulation for internal and interbank transfers.
 
 <!-- github-activity:start -->
 
-**334** active public repositories (excluding forks and this profile).
+**336** active public repositories (excluding forks and this profile).
 
+- [AI-Drive-S08-ex3](https://github.com/tienvuiet/AI-Drive-S08-ex3) · last push 2026-12-17
+- [HN-KS24-CNTT4\_AIDD\_Hackathon01\_test](https://github.com/tienvuiet/HN-KS24-CNTT4_AIDD_Hackathon01_test) · last push 2026-12-17
 - [AI-Drive-S08-lab](https://github.com/tienvuiet/AI-Drive-S08-lab) · last push 2026-12-16
 - [AI-Drive-S08-inclass](https://github.com/tienvuiet/AI-Drive-S08-inclass) · last push 2026-12-16
 - [AI-Drive-S07-ex14](https://github.com/tienvuiet/AI-Drive-S07-ex14) · last push 2026-12-15
-- [AI-Drive-S07-ex15](https://github.com/tienvuiet/AI-Drive-S07-ex15) · last push 2026-12-15
-- [AI-Drive-S06-bai2](https://github.com/tienvuiet/AI-Drive-S06-bai2) · last push 2026-12-14
 
 [Browse all repositories](https://github.com/tienvuiet?tab=repositories)
 
