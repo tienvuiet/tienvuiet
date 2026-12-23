@@ -44,11 +44,11 @@ A banking simulation for internal and interbank transfers.
 
 **338** active public repositories (excluding forks and this profile).
 
+- [JLPT\_N3\_Vocabulary](https://github.com/tienvuiet/JLPT_N3_Vocabulary) · last push 2026-12-22
 - [HN-KS24-CNTT4\_AIDD\_Hackathon01\_de12](https://github.com/tienvuiet/HN-KS24-CNTT4_AIDD_Hackathon01_de12) · last push 2026-12-18
 - [AI-Drive-S09-miprj](https://github.com/tienvuiet/AI-Drive-S09-miprj) · last push 2026-12-17
 - [AI-Drive-S08-ex3](https://github.com/tienvuiet/AI-Drive-S08-ex3) · last push 2026-12-17
 - [HN-KS24-CNTT4\_AIDD\_Hackathon01\_test](https://github.com/tienvuiet/HN-KS24-CNTT4_AIDD_Hackathon01_test) · last push 2026-12-17
-- [AI-Drive-S08-lab](https://github.com/tienvuiet/AI-Drive-S08-lab) · last push 2026-12-16
 
 [Browse all repositories](https://github.com/tienvuiet?tab=repositories)
 
