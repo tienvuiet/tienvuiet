@@ -42,13 +42,13 @@ A banking simulation for internal and interbank transfers.
 
 <!-- github-activity:start -->
 
-**343** active public repositories (excluding forks and this profile).
+**344** active public repositories (excluding forks and this profile).
 
+- [AI-Drive-S13-ex13](https://github.com/tienvuiet/AI-Drive-S13-ex13) · last push 2026-12-30
 - [AI-Drive-S12-btvn](https://github.com/tienvuiet/AI-Drive-S12-btvn) · last push 2026-12-29
 - [AI-Drive-S12-ex8](https://github.com/tienvuiet/AI-Drive-S12-ex8) · last push 2026-12-29
 - [AI-Drive-S11-ex14](https://github.com/tienvuiet/AI-Drive-S11-ex14) · last push 2026-12-28
 - [AI-Drive-S11-ex13](https://github.com/tienvuiet/AI-Drive-S11-ex13) · last push 2026-12-28
-- [Project-TurtorFit](https://github.com/tienvuiet/Project-TurtorFit) · last push 2026-12-28
 
 [Browse all repositories](https://github.com/tienvuiet?tab=repositories)
 
